@@ -1,0 +1,141 @@
+name: Clan4
+description: ''
+open: false
+pvp: false
+anchor: false
+home: ''
+color: '6'
+chests: []
+players:
+- a0acb011-c7e4-33ae-9a02-7d7f14e4cd7d,DEFAULT
+anchoredPlayers: []
+level: 1
+tag: ''
+score: 1
+echest:
+  '10':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:netherrack
+    count: 5
+    schema_version: 1
+  '12':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:soul_sand
+    count: 34
+    schema_version: 1
+  '15':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:diamond_horse_armor
+    count: 1
+    schema_version: 1
+  '16':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:string
+    count: 1
+    schema_version: 1
+  '17':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:dirt
+    count: 4
+    schema_version: 1
+  '19':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:pink_petals
+    count: 15
+    schema_version: 1
+  '23':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:rotten_flesh
+    count: 1
+    schema_version: 1
+  '7':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:sugar_cane
+    count: 64
+    schema_version: 1
+  '13':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:beetroot_seeds
+    count: 3
+    schema_version: 1
+  '14':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:melon_seeds
+    count: 4
+    schema_version: 1
+  '20':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:dirt
+    count: 11
+    schema_version: 1
+  '21':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:raw_iron
+    count: 8
+    schema_version: 1
+  '22':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:wheat_seeds
+    count: 64
+    schema_version: 1
+  '24':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:wheat_seeds
+    count: 6
+    schema_version: 1
+  '4':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:raw_gold
+    count: 6
+    schema_version: 1
+  '5':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:iron_ingot
+    count: 49
+    schema_version: 1
+  '9':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:redstone
+    count: 37
+    schema_version: 1
+  '11':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:music_disc_cat
+    count: 1
+    schema_version: 1
+  '18':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:gold_ingot
+    count: 2
+    schema_version: 1
+  '25':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:diamond
+    count: 8
+    schema_version: 1
+  '26':
+    ==: org.bukkit.inventory.ItemStack
+    DataVersion: 4435
+    id: minecraft:golden_apple
+    count: 1
+    schema_version: 1

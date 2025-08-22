@@ -1,0 +1,15 @@
+name: Clan3
+description: ''
+open: false
+pvp: false
+anchor: false
+home: ''
+color: '6'
+chests: []
+players:
+- a00d21c8-62e6-3f76-80da-f78ae13c7b6c,DEFAULT
+- 745890af-0c27-3086-8e22-5ce890c15ea6,DEFAULT
+anchoredPlayers: []
+level: 1
+tag: ''
+score: 0

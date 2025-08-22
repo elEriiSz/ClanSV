@@ -1,0 +1,13 @@
+name: admin
+description: ''
+open: false
+pvp: false
+anchor: false
+home: ''
+color: '6'
+chests: []
+players:
+- d182d8ec-5c4a-3cba-9860-dfb7abc204d3,DEFAULT
+anchoredPlayers: []
+level: 1
+tag: ''
